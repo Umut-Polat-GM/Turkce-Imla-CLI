@@ -1,0 +1,22 @@
+SET UTF-8
+LANG tr_TR
+TRY iışçğüöaeoubcdfghjklmnprstvyz
+FLAG num
+
+SFX 1 N 1
+SFX 1 0 ler .
+
+SFX 2 N 1
+SFX 2 0 di .
+
+SFX 3 N 1
+SFX 3 0 de .
+
+SFX 4 N 1
+SFX 4 0 iyor .
+
+SFX 5 N 1
+SFX 5 0 ım .
+
+SFX 6 N 1
+SFX 6 0 lar .

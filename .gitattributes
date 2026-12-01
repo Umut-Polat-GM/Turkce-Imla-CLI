@@ -1,0 +1,3 @@
+# Depoda tüm metin dosyaları LF ile saklanır; kural dosyaları ve kaynak kod
+# her platformda (Windows/Linux/macOS) bayt düzeyinde aynı kalır.
+* text=auto eol=lf

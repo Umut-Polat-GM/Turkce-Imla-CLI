@@ -1,0 +1,14 @@
+# Örnek özel kural dosyası.
+# Kullanım:  imla --rules examples/ozel-kurallar.txt belge.txt
+#
+# Biçim:  yanlış => doğru
+#   *  : kök eşleşmesi, ekler korunur:   sörvis* => servis  (sörvisi → servisi)
+#        Yalnızca yanlış ve doğru biçimin son ünlüsü aynıysa kullanın; aksi hâlde
+#        "laptop* => dizüstü bilgisayar" gibi bir kural "laptopu"yu "dizüstü bilgisayaru" yapar.
+#   |  : birden çok öneri:                pc => bilgisayar | kişisel bilgisayar
+#   #  : yorum
+
+laptop => dizüstü bilgisayar
+e-mail => e-posta
+meeting => toplantı
+pc => bilgisayar | kişisel bilgisayar

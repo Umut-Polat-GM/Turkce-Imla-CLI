@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turkce-imla"
+version = "0.1.0"
+description = "Türkçe İmla Düzenleyici: Türkçe yazım, bitişik/ayrı yazım ve noktalama denetleyicisi (CLI + pano)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Türkçe İmla Düzenleyici katkıcıları" }]
+keywords = ["türkçe", "turkish", "imla", "yazım", "spell-check", "proofreading", "cli", "nlp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "Natural Language :: Turkish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []  # Çekirdek yalnızca standart kütüphaneyi kullanır.
+
+[project.optional-dependencies]
+clipboard = ["pyperclip>=1.8"]
+assistant = ["comtypes>=1.2; sys_platform == 'win32'"]
+yaml = ["PyYAML>=6.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+imla = "turkce_imla.cli:main"
+turkce-imla = "turkce_imla.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+turkce_imla = ["data/*.json", "data/*.yaml", "data/*.yml", "data/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

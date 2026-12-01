@@ -1,0 +1,13 @@
+# YAML kural dosyası örneği (PyYAML gerekir: pip install "turkce-imla[yaml]")
+id: KURUM_TERIMLERI
+category: kurum
+description: Kurum içi yazışmalarda tercih edilen terimler
+severity: uyarı
+entries:
+  - wrong: deadline
+    correct: son teslim tarihi
+  - wrong: feedback
+    correct: [geri bildirim, dönüt]
+  - wrong: toplantı ayarlamak
+    correct: toplantı düzenlemek
+    note: Kurum yazım rehberi, madde 4
